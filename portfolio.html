@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      scroll-behavior: smooth;
+    }
+
+    section {
+      padding: 60px;
+      text-align: center;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      color: white;
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      background: black;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #555;
+    }
+
+    /* Projects */
+    .projects div {
+      margin: 10px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      transition: transform 0.3s;
+    }
+
+    .projects div:hover {
+      transform: scale(1.05);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      section {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Hello, I'm Zakir Hussain👋</h1>
+    <p>Web Developer | Learner</p>
+    <button onclick="document.getElementById('projects').scrollIntoView()">View My Work</button>
+  </section>
+
+  <!-- About -->
+  <section>
+    <h2>About Me</h2>
+    <p>I am a beginner web developer learning HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div>Project 1 - Landing Page</div>
+    <div>Project 2 - portfolio</div>
+  </section>
+
+  <!-- Contact -->
+  <section>
+    <h2>Contact Me</h2>
+    <p>Email:bca.s250029@gmail.com</p>
+  </section>
+
+</body>
+</html>
